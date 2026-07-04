@@ -1,0 +1,6 @@
+{
+  "name": "Structured Journal",
+  "description": "Log your thoughts, recipes, and daily activities easily and export them into a perfectly formatted, structured PDF book grouped by month.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
